@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25408" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Y6W-OH-hqX">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25407"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="s0d-6b-0kx">
+            <objects>
+                <viewController id="Y6W-OH-hqX" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="OHw-kI-6oh">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                        <subviews>
+                            <imageView contentMode="scaleAspectFit" image="creditcard.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="cbA-2m-0hR">
+                                <rect key="frame" x="164.66666666666666" y="366.66666666666669" width="64" height="60.666666666666686"/>
+                                <color key="tintColor" systemColor="systemBlueColor"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Banking" textAlignment="center" lineBreakMode="tailTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="SYk-Ie-25X">
+                                <rect key="frame" x="143.33333333333334" y="445" width="106.66666666666666" height="34"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="28"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="lJg-Za-fmt"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="SYk-Ie-25X" firstAttribute="centerX" secondItem="OHw-kI-6oh" secondAttribute="centerX" id="Cg7-BA-052"/>
+                            <constraint firstItem="cbA-2m-0hR" firstAttribute="centerY" secondItem="OHw-kI-6oh" secondAttribute="centerY" constant="-29" id="DVe-7G-HJP"/>
+                            <constraint firstItem="SYk-Ie-25X" firstAttribute="top" secondItem="cbA-2m-0hR" secondAttribute="bottom" constant="16" id="LL4-Ak-r8v"/>
+                            <constraint firstItem="cbA-2m-0hR" firstAttribute="centerX" secondItem="OHw-kI-6oh" secondAttribute="centerX" id="Rhd-te-N06"/>
+                            <constraint firstItem="cbA-2m-0hR" firstAttribute="height" constant="64" id="fpv-GY-ssd"/>
+                            <constraint firstItem="cbA-2m-0hR" firstAttribute="width" constant="64" id="pAe-sc-JSf"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Ief-a0-LHa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="140" y="92"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="creditcard.fill" catalog="system" width="128" height="91"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBlueColor">
+            <color red="0.0" green="0.53333333329999999" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

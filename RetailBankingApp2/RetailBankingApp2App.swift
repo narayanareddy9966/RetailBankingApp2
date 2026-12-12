@@ -9,9 +9,11 @@ import SwiftUI
 
 @main
 struct RetailBankingApp2App: App {
+    @State private var appState = AppDependencies.makeState()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(appState: appState)
         }
     }
 }
